@@ -69,4 +69,4 @@ This concept is introduced in Chapter 6 of BlueJ
 ## Testing
 Completed 
 ## Evaluation
-With the naïve ticket machine, the method for destination did not exist and it can only store the cost of the ticket. With the improved ticket machine, the user would be able to choose their own destination and would be able to see the price of the ticket. 
+With the naïve ticket machine, the method for destination did not exist and it can only store the cost of the ticket. With the improved ticket machine, the user would be able to choose their own destination and would be able to see the price of the ticket. To make this possible, I used the extend keyword to be able to extend/inherit the functionality of the Ticket class to the Ticket machine class. The ticketmachine class would be able to inherit the instance variables of the ticket class.
