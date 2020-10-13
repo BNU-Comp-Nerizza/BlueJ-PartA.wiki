@@ -1,8 +1,8 @@
 ## This repository
-### This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications. Students need to take a copy of this repository by going to code and clicking on Use this template. The new repository should be called something like Myname-BlueJApps.
+This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications. Students need to take a copy of this repository by going to code and clicking on Use this template. The new repository should be called something like Myname-BlueJApps.
 
 ## The Applications Wiki Pages
-### The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation. Please see the video Introduction to GitHub Wikis and create a wiki home pages based on this Home Page Template
+The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation. Please see the video Introduction to GitHub Wikis and create a wiki home pages based on this Home Page Template
 
 ## CW1 Part A (Due Week 7 Mon 09/Nov/2020 2pm)
 * Due Week 3 App01: Lab Class
