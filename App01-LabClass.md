@@ -28,3 +28,4 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 3. There is no user interface and the program can only be used in BlueJ
 4. There is no connection between a LabClass and a Course
 5. Courses should contain multiple LabClasses
+
