@@ -4,9 +4,9 @@ I was taught from a very early age on how to use computer which allows me to bec
 ## CO452 Lesson : Wed 10:30 Nick 
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App01-LabClass)   
-2. [App02: Ticket Machine]()   
-3. [App03: Student Grades]()   
-4. [App04: Stock Management]()
+2. [App02: Ticket Machine](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App02:-Ticket-Machine)   
+3. [App03: Student Grades](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App03:-StudentGrades)   
+4. [App04: Stock Management](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App04:-Products)
 ## Course Work Assessment Part B
-5. [App05: Product Stock Application]()
+5. [App05: Product Stock Application](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App05:-Stock-App)
 6. [App06: Zuul Game Console Application]()
