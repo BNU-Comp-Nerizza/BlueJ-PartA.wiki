@@ -1,15 +1,12 @@
-## This repository
-This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications. Students need to take a copy of this repository by going to code and clicking on Use this template. The new repository should be called something like Myname-BlueJApps.
-
-## The Applications Wiki Pages
-The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation. Please see the video Introduction to GitHub Wikis and create a wiki home pages based on this Home Page Template
-
-## CW1 Part A (Due Week 7 Mon 09/Nov/2020 2pm)
-* Due Week 3 
-* Due Week 4 App02: Ticket Machine
-* Due Week 5 App03: Student Grades
-* Due Week 7 App04: Product Stock
-## CW1 Part B (Due Week 14 Mon 18/Jan/2021 2pm)
-* Due Week 9 App05: Product Stock UI
-* Due Week 11 App06: Zuul Game
-* Due Week 14 App07: tba
+# Wiki Home Page: Nerizza Flores ID: 22012268
+## BSc Cyber Security
+I was taught from a very early age on how to use computer which allows me to become more interested on the development of technology which is why I took IT in college. My college built the foundation of my IT knowledge and skills which it motivates me to learn more thus I purse the degree in Cybersecurity. 
+## CO452 Lesson : Wed 10:30 Nick 
+## Course Work Assessment Part A
+1. [App01: LabClass]()   
+2. [App02: Ticket Machine]()   
+3. [App03: Student Grades]()   
+4. [App04: Stock Management]()
+## Course Work Assessment Part B
+5. [App05: Product Stock Application]()
+6. [App06: Zuul Game Console Application]()
