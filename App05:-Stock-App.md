@@ -66,7 +66,12 @@ Once the basic menu is working then extend the menu to offer the following addit
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app05-stock/Testing8-10)   
 
 ## Evaluation (10  Marks)
-* 
+Improvements that could be done:
+* Create a _Customer_ Class including basic description of the customers as fields such as name, address and phone number.
+* Create a _Supplier_ Class including basic description of the suppliers as fields such as company name, product that they deliver and invoice.
+* Include the _price_ for the product. Price can be added as field in the Product Class. 
+* Add a method to calculate the _total_ for the _sold _product and _delivered_ product. Based on the accumulated total from the sold product and delivered product, check the income and expenditure. 
+* If product is unavailable (out of stock), put a notice on how long it would take for the product to be available again 
 
 
 
