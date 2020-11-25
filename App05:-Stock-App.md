@@ -65,10 +65,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "New Product" | Error Message | Product cannot be added. Error Message showing (Pass) |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error Message Showing (Pass) | |
 | 08 | Remove Product | id = 113| Product removed | Product have been removed (Pass) | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error Message Showing (Pass)  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product cannot be found. Error Message Showing (Pass)  | |
 | 10 | Print All Products | Print Chosen | 4 products listed | Printing all products (Pass) | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Quantity have been increased (Pass) | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  Error Message Showing (Pass) | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  Error Message Showing (Pass) | Quantity did not increase (remains 8) |
 | 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | 2 of the quantity have been sold (Pass) | |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Error Message is showing.| |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  Error Message Showing (Pass) | |   
@@ -77,8 +77,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app05-stock/Testing1-7)   
+[Tests 8 to 17.txt](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app05-stock/Testing8-10)   
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
