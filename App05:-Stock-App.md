@@ -1,5 +1,4 @@
 # App05: Product Stock Application (with console based UI)
-*Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
 ## Description
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the Stock Manager which contained a list of products that were being stocked and sold.
 
@@ -41,7 +40,6 @@ Once the basic menu is working then extend the menu to offer the following addit
 ## Testing
 
 ### Black Box Testing (10 marks)
-*The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product added (Pass) | |
@@ -62,13 +60,13 @@ Once the basic menu is working then extend the menu to offer the following addit
 | 16 | Search Product | name = "Samsung" | 2 Product Listed | Printing 2 Samsung products (Pass) | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed | Printing all low stock product | |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
+### Link to the testing
 
 [Tests 1 to 7.txt](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app05-stock/Testing1-7)   
 [Tests 8 to 17.txt](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app05-stock/Testing8-10)   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+* 
 
 
 
