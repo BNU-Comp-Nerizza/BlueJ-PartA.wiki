@@ -15,7 +15,7 @@ NASA have appointed the player as the captain of the Jupiter Space Project. On t
 ### Items
 Each room have different items. There are over 27 items within the game. The player can pick every item and it will be added to the score. However there are only few items that can be used:
 1. Battery - used to recharge the energy. Need 5 batteries or the player lose. 
-2. Chips - can be eaten. 
+2. Chips - can be used to add score. 
 3. Bandaid - can be used to add score. 
 ### Rooms
 There are total of 8 rooms within the game, all based on a spaceship settings:
