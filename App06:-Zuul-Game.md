@@ -81,6 +81,20 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. Item issue. Other items are not showing
+2. Take command issue. Item not storing in inventory
+3. Back command issue. Error message not showing
+4. Add score issue. It was adding score but it was not retaining
+5. Add score issue. Score is always 0. 
+6. Add score. player get method has an error
+7. Count battery issue. Count was not incrementing
+8. Winning condition not working. When going to the room the game is not ending
+9. Use command issue. Items can be used but score is not adding
+10. Use command issue. Showing other condition. 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Adding Enemies with different level of attacks and health. Can be added as Enemy class. 
+2. Adding more conditions before winning the game. 
+3. Adding multiple players rather than making one player play the game. 
+4. Adding items that can be used as an attack or defence. 
+5. Add more NPC to expand the story.
