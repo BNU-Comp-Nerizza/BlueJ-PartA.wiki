@@ -15,8 +15,6 @@ NASA have appointed the player as the captain of the Jupiter Space Project. On t
 ### Items
 Each room have different items. There are over 27 items within the game. The player can pick every item and it will be added to the score. However there are only few items that can be used:
 1. Battery - used to recharge the energy. Need 5 batteries or the player lose. 
-2. Chips - can be used to add score. 
-3. Bandaid - can be used to add score. 
 ### Rooms
 There are total of 8 rooms within the game, all based on a spaceship settings:
 1. Staff Room 
@@ -48,12 +46,30 @@ The design must be an extension of this basic design.
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 *The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | Enter Player Name | Player Name | Add Player name in the Story | Pass (Add Player name in the Story) | |    
+| 02 | Test Help command | input "help" | Print help (including objective and command list) | Pass (print help)  | |    
+| 03 | Test Stats command | input "stats" | Print stats (including name, score and energy) | Pass (print stats) | |   
+| 04 | Test inventory command | input "inventory" | Prints empty inventory | Pass (prints empty inventory) | |    
+| 05 | Test look command | input "look" | Prints current room of the player | Pass (Prints the current room of the player) | |    
+| 06 | Test go command | "Go east" from Staff Room | Go to the east room | Pass (go to east room) | |   
+| 07 | Test back command  | input "back" | Go back to prev room (Staff Room) | Pass (went back to previous room) | |    
+| 08 | Test go to no exit | "Go west" from Staff Room | No exit message | Pass (prints error message) | |    
+| 09 | Test back command again | input "back" | Error back message | Pass (prints error message) | |   
+| 10 | Test go command (no exit)  | input "go" | Go where message | Pass (prints error message) | |    
+| 11 | Test take command | input "take battery" from Staff Room | Picked Battery, Count Battery + 1 and Add Score (+10) | Pass (Same as expected result) | |    
+| 12 | Check inventory | input "inventory" | prints inventory list with battery | Pass (same as expected result | |   
+| 13 | Take another item  | input "take chips" | Picked Chips, Count Battery remains the same and Add Score (+5), Total Score must be 15 | Pass (Same as expected result) | |    
+| 14 | Check inventory | input "inventory" | prints inventory list with battery and chips | Pass (Same as expected result) | |    
+| 15 | Take same item | input "take chips" | Error message | Pass (Same as expected result) | |   
+| 16 | Take another item  | input "take t-shirt" | Picked t-shirt, Count Battery remains the same and Add Score (+5), Total Score must be 20 | Pass (Same as expected result) | |    
+| 17 | Drop item | input "drop item" | Dropped item | Pass (item was dropped no item listed in inventory) | |    
+| 18 | Use item | input "use battery" | Energy + 1 | Pass (same as expected result | |   
+| 19 | Update stats  | input "stats" | Stats updated with 1 energy recharge | Pass (same as expected result)  | |       
+| 21 | Use item | input "use t-shirt" | Product cannot be use | Pass (same as expected result) | |  
+| 20 | Test Winning Condition | go to engine room with 1 energy | No win message | Pass (same as expected result) | | 
+| 21 | Test Winning Condition | go to engine room with 5 energy | Win Message end game | Pass (same expected result) | |     
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
