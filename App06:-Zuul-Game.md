@@ -38,11 +38,12 @@ There are total of 8 rooms within the game, all based on a spaceship settings:
 10. Stats: checking the players stats including score and energy.
 ## Software Design
 ### Map
+![Map](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app06-ZuulGame/Map.PNG)  
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 ![UML Use Case Diagram](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app06-ZuulGame/UseCasediagram.png)  
 ### UML Class Diagram (20 marks for 10 classes)
 The design must be an extension of this basic design.   
-![Basic Design]()
+![Basic Design](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/blob/master/app06-ZuulGame/UMLdiagram.png)
 *The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
