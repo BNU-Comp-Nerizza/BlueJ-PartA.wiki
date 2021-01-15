@@ -9,4 +9,4 @@ I was taught from a very early age on how to use computer which allows me to bec
 4. [App04: Stock Management](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App04:-Products)
 ## Course Work Assessment Part B
 5. [App05: Product Stock Application](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App05:-Stock-App)
-6. [App06: Zuul Game Console Application]()
+6. [App06: Zuul Game Console Application](https://github.com/BNU-Comp-Nerizza/BlueJ-PartA/wiki/App06:-Zuul-Game)
