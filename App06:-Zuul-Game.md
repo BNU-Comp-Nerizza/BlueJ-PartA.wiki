@@ -1,6 +1,6 @@
 # App06: Zuul Game Console Application
 ## Description (10 Marks)
-The updated version of the game that I have created is inspired on one of popular game of 2020, among us, however this is a simplified text version of the game. The story settings is within the spaceship. The player role would be the astronaut.  
+The updated version of the game that I have created is inspired on one of popular game of 2020, among us, however this is a simplified text version of the game. The story settings is within the spaceship. The player role would be the astronaut. The player would be able to use different commands to be able to play the game. 
 
 ## User Requirements/Game Requirements
 ### Story
@@ -14,7 +14,9 @@ NASA have appointed the player as the captain of the Jupiter Space Project. On t
 2. Player have energy which can be added when using the item battery
 ### Items
 Each room have different items. There are over 27 items within the game. The player can pick every item and it will be added to the score. However there are only few items that can be used:
-1. Battery - used to recharge the energy. Need 5 batteries or the player lose. 
+*  Battery - used to recharge the energy. Need 5 batteries or the player lose. 
+*  Chips (foods) - can be used/ eaten. Additional points will be added based on the food.
+*  Apple/Banana/Orange (foods) - can be used/ eaten. Additional points will be added based on the food.
 ### Rooms
 There are total of 8 rooms within the game, all based on a spaceship settings:
 1. Staff Room 
